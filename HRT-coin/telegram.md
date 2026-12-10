@@ -47,12 +47,12 @@ $HRT 💖 عملة مزحة بين الأصدقاء على سولانا.
 
 ## الرسالة المثبتة (بعد الإطلاق)
 
-استبدل `[CA]` بعنوان العقد.
+عنوان العقد مُضاف. انسخ ما داخل الصندوق وثبّته بدل رسالة ما قبل الإطلاق.
 
 ```
 📌 الرسمي فقط:
-CA: [CA]
-pump.fun: https://pump.fun/coin/[CA]
+CA: 4ohNDGqpvcZXSvtABFtSet1GfkoeEbKQCo8NYv9Mpump
+pump.fun: https://pump.fun/coin/4ohNDGqpvcZXSvtABFtSet1GfkoeEbKQCo8NYv9Mpump
 الموقع: https://najmiho.github.io/najmiho/HRT-coin/site/
 
 مزحة بين الأصدقاء، ليست استثمارًا. لن نطلب منك أبدًا عبارة الاسترداد.

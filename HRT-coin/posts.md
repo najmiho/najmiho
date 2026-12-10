@@ -1,6 +1,6 @@
 # منشورات جاهزة
 
-استبدل `[CA]` بعنوان العقد بعد الإطلاق.
+عنوان العقد مُضاف في كل المنشورات.
 
 ## X (تويتر)
 
@@ -8,7 +8,7 @@
 💖 $HRT is live on Solana!
 A joke coin made with love, just for fun. No promises, just vibes 😄
 Not an investment.
-CA: [CA]
+CA: 4ohNDGqpvcZXSvtABFtSet1GfkoeEbKQCo8NYv9Mpump
 https://najmiho.github.io/najmiho/HRT-coin/site/
 ```
 
@@ -16,7 +16,7 @@ https://najmiho.github.io/najmiho/HRT-coin/site/
 وصلت عملة $HRT 💖
 مزحة بين الأصدقاء على سولانا، لا وعود، فقط ضحك 😄
 ليست استثمارًا.
-CA: [CA]
+CA: 4ohNDGqpvcZXSvtABFtSet1GfkoeEbKQCo8NYv9Mpump
 ```
 
 ## تيليجرام / واتساب (للأصدقاء)
@@ -26,5 +26,5 @@ CA: [CA]
 مجرد مزحة، لا أحد يحط فيها فلوس جد!
 الموقع: https://najmiho.github.io/najmiho/HRT-coin/site/
 المجموعة: https://t.me/HRT_joke_coin
-CA: [CA]
+CA: 4ohNDGqpvcZXSvtABFtSet1GfkoeEbKQCo8NYv9Mpump
 ```

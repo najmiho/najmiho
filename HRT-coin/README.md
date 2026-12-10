@@ -50,7 +50,7 @@
 ## 🌐 الموقع
 
 - الملف: `site/index.html`، وصورته في `site/assets/`.
-- بعد الإطلاق يُضاف عنوان العقد ورابط تيليجرام في كائن `CONFIG` أسفل الملف، فتظهر الأزرار والروابط تلقائيًا.
+- عنوان العقد ورابط تيليجرام مضافان في كائن `CONFIG` أسفل الملف، ومنهما تظهر الأزرار والروابط تلقائيًا.
 - طريقة تفعيل GitHub Pages في `LAUNCH-CHECKLIST.md`.
 - للمعاينة على هذا السيرفر: `python -m http.server 8080 --bind 127.0.0.1 --directory HRT-coin/site` ثم افتح `http://127.0.0.1:8080`.
 
@@ -64,10 +64,12 @@
 
 للبانر غيّر المقاس إلى `1500,500` واسم الملفين إلى `HRT-banner`. إذا غيّرت الشعار فانسخه أيضًا إلى `site/assets/HRT-logo.png`.
 
-## 🚀 بعد الإطلاق، سجّل عنوان العقد هنا
+## 🚀 عنوان العقد (تم الإطلاق)
 
 ```
-Contract Address: ______________________________
+Contract Address: 4ohNDGqpvcZXSvtABFtSet1GfkoeEbKQCo8NYv9Mpump
+Pump.fun: https://pump.fun/coin/4ohNDGqpvcZXSvtABFtSet1GfkoeEbKQCo8NYv9Mpump
+تاريخ الإطلاق: 10 ديسمبر 2026
 ```
 
 ## ⚠️ تنبيهات
