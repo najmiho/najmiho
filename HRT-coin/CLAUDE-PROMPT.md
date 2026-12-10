@@ -20,9 +20,13 @@ git checkout claude/elegant-meitner-vzm827
 - README.md: الدليل الكامل (بيانات الإطلاق، التكلفة، خطوات Pump.fun، التنبيهات)
 - description.md: وصف العملة بالعربي والإنجليزي
 - posts.md: منشورات جاهزة لـ X وتيليجرام وواتساب
-- logo/HRT-logo.png: الشعار 1000×1000 (قلب أحمر عليه HRT فوق عملة ذهبية، خلفية بنفسجية وردية)، وهو الملف الذي يُرفع على Pump.fun
+- LAUNCH-CHECKLIST.md: خطوات الإطلاق كاملة مع الرسوم ومصادرها
+- telegram.md: إعداد مجموعة تيليجرام (الوصف والقوانين والترحيب والرسالة المثبتة)
+- site/index.html: موقع العملة، يُستضاف على GitHub Pages: https://najmiho.github.io/najmiho/HRT-coin/site/ (عنوان العقد ورابط تيليجرام في CONFIG)
+- logo/HRT-logo.png: الشعار 1000×1000 (علامة القلب: قلب وردي مسطح عليه HRT بالأبيض على خلفية بنفسجية داكنة)، يُرفع في خانة Image
+- logo/HRT-banner.png: البانر 1500×500، يُرفع في خانة Banner
 - logo/HRT-logo.svg: نسخة قابلة للتكبير
-- logo/HRT-logo-source.html: مصدر الشعار، يُعدَّل ثم يُحوَّل إلى PNG
+- logo/HRT-logo-source.html و HRT-banner-source.html: المصادر، تُعدَّل ثم تُحوَّل إلى PNG
 
 ## ما اتفقنا عليه
 - Name: HRT ، Ticker: HRT
