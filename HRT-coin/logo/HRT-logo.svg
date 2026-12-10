@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+<defs>
+  <radialGradient id="bg" cx="50%" cy="40%" r="75%">
+    <stop offset="0" stop-color="#ff5fa2"/><stop offset="0.55" stop-color="#b0228c"/><stop offset="1" stop-color="#3a0b5c"/>
+  </radialGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#fff2b0"/><stop offset="0.35" stop-color="#ffd23f"/><stop offset="0.7" stop-color="#e9a400"/><stop offset="1" stop-color="#a86b00"/>
+  </linearGradient>
+  <linearGradient id="goldIn" x1="0" y1="1" x2="1" y2="0">
+    <stop offset="0" stop-color="#ffe680"/><stop offset="0.5" stop-color="#ffc21a"/><stop offset="1" stop-color="#ffefa8"/>
+  </linearGradient>
+  <linearGradient id="heart" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ff6b8b"/><stop offset="1" stop-color="#d0103a"/>
+  </linearGradient>
+  <filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#1a0030" flood-opacity="0.55"/></filter>
+  <filter id="tsh"><feDropShadow dx="0" dy="6" stdDeviation="4" flood-color="#5a0018" flood-opacity="0.6"/></filter>
+</defs>
+<rect width="1000" height="1000" fill="url(#bg)"/>
+<g fill="#fff" opacity="0.85">
+  <path d="M150 170 l10 28 28 10 -28 10 -10 28 -10 -28 -28 -10 28 -10z"/>
+  <path d="M845 210 l7 20 20 7 -20 7 -7 20 -7 -20 -20 -7 20 -7z"/>
+  <path d="M820 830 l9 24 24 9 -24 9 -9 24 -9 -24 -24 -9 24 -9z"/>
+  <path d="M175 815 l6 16 16 6 -16 6 -6 16 -6 -16 -16 -6 16 -6z"/>
+</g>
+<g filter="url(#sh)">
+  <circle cx="500" cy="500" r="380" fill="url(#gold)"/>
+  <circle cx="500" cy="500" r="380" fill="none" stroke="#8a5400" stroke-width="6"/>
+  <circle cx="500" cy="500" r="352" fill="none" stroke="#fff3c4" stroke-width="10" stroke-dasharray="4 14" opacity="0.8"/>
+  <circle cx="500" cy="500" r="320" fill="url(#goldIn)" stroke="#b77a00" stroke-width="8"/>
+</g>
+<path filter="url(#sh)" fill="url(#heart)" stroke="#fff" stroke-width="12" stroke-linejoin="round"
+  d="M500 770 C 300 640 200 540 200 420 C 200 330 270 265 355 265 C 420 265 470 300 500 350 C 530 300 580 265 645 265 C 730 265 800 330 800 420 C 800 540 700 640 500 770 Z"/>
+<ellipse cx="350" cy="355" rx="55" ry="32" fill="#fff" opacity="0.35" transform="rotate(-30 350 355)"/>
+<text x="500" y="555" text-anchor="middle" font-family="Inter Display" font-weight="900" font-size="190" fill="#fff" letter-spacing="4" filter="url(#tsh)">HRT</text>
+<text x="500" y="935" text-anchor="middle" font-family="Inter Display" font-weight="800" font-size="56" fill="#fff" letter-spacing="10" opacity="0.95">$HRT</text>
+</svg></body></html>
