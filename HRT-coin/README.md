@@ -30,7 +30,7 @@
 | Banner | `logo/HRT-banner.png` |
 | Description | من ملف `description.md` |
 | Website | `https://najmiho.github.io/najmiho/HRT-coin/site/` |
-| Telegram | رابط المجموعة العامة (يُنشأ قبل الإطلاق) |
+| Telegram | `https://t.me/HRT_joke_coin` |
 | X / Twitter | لا يوجد |
 | الشبكة | Solana |
 | المنصة | pump.fun |
